@@ -1,0 +1,46 @@
+
+Incident ID: INC_046
+
+Incident Category: scan_404
+
+Incident Start: 2026-12-02 01:21:00
+
+Incident End: 2026-12-02 01:24:00
+
+OBSERVED METRICS:
+
+Total Requests: 453
+
+Average Response Time: 0.1128 seconds
+
+Maximum Response Time: 0.5160 seconds
+
+Total HTTP 4xx Errors: 291
+
+Total HTTP 5xx Errors: 6
+
+Average Error Rate: 0.5563
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 404: 289 requests
+HTTP 200: 156 requests
+HTTP 500: 6 requests
+HTTP 401: 2 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/products: 47 requests
+/backup.zip: 43 requests
+/phpmyadmin: 41 requests
+/: 40 requests
+/wp-login.php: 40 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

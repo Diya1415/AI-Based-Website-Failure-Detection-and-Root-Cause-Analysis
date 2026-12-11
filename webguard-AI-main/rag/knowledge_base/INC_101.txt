@@ -1,0 +1,46 @@
+
+Incident ID: INC_101
+
+Incident Category: scan_404
+
+Incident Start: 2026-12-02 09:50:00
+
+Incident End: 2026-12-02 09:55:00
+
+OBSERVED METRICS:
+
+Total Requests: 637
+
+Average Response Time: 0.1129 seconds
+
+Maximum Response Time: 0.4280 seconds
+
+Total HTTP 4xx Errors: 436
+
+Total HTTP 5xx Errors: 4
+
+Average Error Rate: 0.6100
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 404: 435 requests
+HTTP 200: 197 requests
+HTTP 500: 4 requests
+HTTP 401: 1 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/backup.zip: 72 requests
+/.env: 71 requests
+/phpmyadmin: 63 requests
+/config: 63 requests
+/products: 62 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

@@ -1,0 +1,47 @@
+
+Incident ID: INC_089
+
+Incident Category: error_spike
+
+Incident Start: 2026-12-02 08:19:00
+
+Incident End: 2026-12-02 08:23:00
+
+OBSERVED METRICS:
+
+Total Requests: 323
+
+Average Response Time: 0.4544 seconds
+
+Maximum Response Time: 1.1970 seconds
+
+Total HTTP 4xx Errors: 2
+
+Total HTTP 5xx Errors: 210
+
+Average Error Rate: 0.5852
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 500: 127 requests
+HTTP 200: 111 requests
+HTTP 502: 42 requests
+HTTP 503: 41 requests
+HTTP 404: 2 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/products: 102 requests
+/: 65 requests
+/search: 55 requests
+/api/data: 43 requests
+/login: 33 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

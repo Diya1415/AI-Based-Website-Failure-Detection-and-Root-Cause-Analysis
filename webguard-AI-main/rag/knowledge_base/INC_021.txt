@@ -1,0 +1,46 @@
+
+Incident ID: INC_021
+
+Incident Category: login_failures
+
+Incident Start: 2026-12-01 21:52:00
+
+Incident End: 2026-12-01 21:54:00
+
+OBSERVED METRICS:
+
+Total Requests: 299
+
+Average Response Time: 0.1595 seconds
+
+Maximum Response Time: 0.3970 seconds
+
+Total HTTP 4xx Errors: 185
+
+Total HTTP 5xx Errors: 2
+
+Average Error Rate: 0.4956
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 401: 181 requests
+HTTP 200: 112 requests
+HTTP 404: 4 requests
+HTTP 500: 2 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/login: 191 requests
+/products: 34 requests
+/search: 29 requests
+/: 24 requests
+/checkout: 11 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

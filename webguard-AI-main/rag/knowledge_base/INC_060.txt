@@ -1,0 +1,47 @@
+
+Incident ID: INC_060
+
+Incident Category: slow_response
+
+Incident Start: 2026-12-02 03:23:00
+
+Incident End: 2026-12-02 03:25:00
+
+OBSERVED METRICS:
+
+Total Requests: 180
+
+Average Response Time: 1.5703 seconds
+
+Maximum Response Time: 5.4370 seconds
+
+Total HTTP 4xx Errors: 4
+
+Total HTTP 5xx Errors: 18
+
+Average Error Rate: 0.1091
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 200: 158 requests
+HTTP 504: 15 requests
+HTTP 404: 3 requests
+HTTP 500: 3 requests
+HTTP 401: 1 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/products: 49 requests
+/: 42 requests
+/search: 39 requests
+/login: 22 requests
+/api/data: 16 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

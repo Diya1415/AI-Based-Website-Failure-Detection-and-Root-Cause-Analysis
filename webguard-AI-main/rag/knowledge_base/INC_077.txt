@@ -1,0 +1,45 @@
+
+Incident ID: INC_077
+
+Incident Category: scan_404
+
+Incident Start: 2026-12-02 06:16:00
+
+Incident End: 2026-12-02 06:20:00
+
+OBSERVED METRICS:
+
+Total Requests: 448
+
+Average Response Time: 0.1009 seconds
+
+Maximum Response Time: 0.4820 seconds
+
+Total HTTP 4xx Errors: 333
+
+Total HTTP 5xx Errors: 7
+
+Average Error Rate: 0.6571
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 404: 333 requests
+HTTP 200: 108 requests
+HTTP 500: 7 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/.env: 52 requests
+/admin: 51 requests
+/backup.zip: 51 requests
+/phpmyadmin: 49 requests
+/config: 49 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

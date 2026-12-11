@@ -1,0 +1,46 @@
+
+Incident ID: INC_034
+
+Incident Category: traffic_burst
+
+Incident Start: 2026-12-01 23:44:00
+
+Incident End: 2026-12-01 23:48:00
+
+OBSERVED METRICS:
+
+Total Requests: 1978
+
+Average Response Time: 0.2022 seconds
+
+Maximum Response Time: 0.4190 seconds
+
+Total HTTP 4xx Errors: 3
+
+Total HTTP 5xx Errors: 600
+
+Average Error Rate: 0.2486
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 200: 1375 requests
+HTTP 503: 598 requests
+HTTP 404: 3 requests
+HTTP 500: 2 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/products: 382 requests
+/login: 337 requests
+/: 327 requests
+/search: 326 requests
+/api/data: 304 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

@@ -1,0 +1,19 @@
+{
+    "incidents": [
+        {
+            "incident": "Database connection failure",
+            "cause": "Database connection pool exhausted",
+            "solution": "Increase connection pool and optimize database queries"
+        },
+        {
+            "incident": "High server response time",
+            "cause": "Server overload",
+            "solution": "Optimize server processing and reduce unnecessary requests"
+        },
+        {
+            "incident": "HTTP 500 errors",
+            "cause": "Internal server error",
+            "solution": "Check application logs and investigate backend failures"
+        }
+    ]
+}

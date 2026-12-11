@@ -1,0 +1,46 @@
+
+Incident ID: INC_129
+
+Incident Category: traffic_burst
+
+Incident Start: 2026-12-02 14:18:00
+
+Incident End: 2026-12-02 14:21:00
+
+OBSERVED METRICS:
+
+Total Requests: 1142
+
+Average Response Time: 0.2101 seconds
+
+Maximum Response Time: 0.4730 seconds
+
+Total HTTP 4xx Errors: 1
+
+Total HTTP 5xx Errors: 371
+
+Average Error Rate: 0.2506
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 200: 770 requests
+HTTP 503: 368 requests
+HTTP 500: 3 requests
+HTTP 404: 1 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/products: 225 requests
+/: 195 requests
+/login: 186 requests
+/search: 181 requests
+/api/data: 180 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

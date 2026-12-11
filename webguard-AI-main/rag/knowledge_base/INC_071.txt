@@ -1,0 +1,48 @@
+
+Incident ID: INC_071
+
+Incident Category: error_spike
+
+Incident Start: 2026-12-02 05:19:00
+
+Incident End: 2026-12-02 05:21:00
+
+OBSERVED METRICS:
+
+Total Requests: 228
+
+Average Response Time: 0.4136 seconds
+
+Maximum Response Time: 1.1920 seconds
+
+Total HTTP 4xx Errors: 4
+
+Total HTTP 5xx Errors: 130
+
+Average Error Rate: 0.4645
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 200: 94 requests
+HTTP 500: 75 requests
+HTTP 502: 29 requests
+HTTP 503: 26 requests
+HTTP 404: 3 requests
+HTTP 401: 1 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/products: 71 requests
+/search: 51 requests
+/: 39 requests
+/login: 26 requests
+/api/data: 24 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

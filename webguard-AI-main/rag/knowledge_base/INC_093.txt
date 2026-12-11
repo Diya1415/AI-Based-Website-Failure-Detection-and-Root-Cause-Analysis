@@ -1,0 +1,45 @@
+
+Incident ID: INC_093
+
+Incident Category: slow_response
+
+Incident Start: 2026-12-02 08:51:00
+
+Incident End: 2026-12-02 08:53:00
+
+OBSERVED METRICS:
+
+Total Requests: 125
+
+Average Response Time: 1.5833 seconds
+
+Maximum Response Time: 5.4040 seconds
+
+Total HTTP 4xx Errors: 2
+
+Total HTTP 5xx Errors: 13
+
+Average Error Rate: 0.1191
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 200: 110 requests
+HTTP 504: 13 requests
+HTTP 404: 2 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/products: 51 requests
+/search: 23 requests
+/: 21 requests
+/api/data: 11 requests
+/checkout: 10 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

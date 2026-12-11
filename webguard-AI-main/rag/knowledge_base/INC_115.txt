@@ -1,0 +1,44 @@
+
+Incident ID: INC_115
+
+Incident Category: scan_404
+
+Incident Start: 2026-12-02 12:10:00
+
+Incident End: 2026-12-02 12:13:00
+
+OBSERVED METRICS:
+
+Total Requests: 396
+
+Average Response Time: 0.1109 seconds
+
+Maximum Response Time: 0.4580 seconds
+
+Total HTTP 4xx Errors: 292
+
+Total HTTP 5xx Errors: 0
+
+Average Error Rate: 0.5856
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 404: 292 requests
+HTTP 200: 104 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/wp-login.php: 46 requests
+/config: 45 requests
+/phpmyadmin: 41 requests
+/backup.zip: 38 requests
+/admin: 37 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.

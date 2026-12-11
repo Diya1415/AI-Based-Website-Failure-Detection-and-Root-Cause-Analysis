@@ -1,0 +1,46 @@
+
+Incident ID: INC_098
+
+Incident Category: login_failures
+
+Incident Start: 2026-12-02 09:25:00
+
+Incident End: 2026-12-02 09:30:00
+
+OBSERVED METRICS:
+
+Total Requests: 584
+
+Average Response Time: 0.1571 seconds
+
+Maximum Response Time: 0.4660 seconds
+
+Total HTTP 4xx Errors: 371
+
+Total HTTP 5xx Errors: 3
+
+Average Error Rate: 0.5728
+
+HTTP STATUS DISTRIBUTION:
+
+HTTP 401: 365 requests
+HTTP 200: 210 requests
+HTTP 404: 6 requests
+HTTP 500: 3 requests
+
+MOST FREQUENT ENDPOINTS:
+
+/login: 381 requests
+/products: 65 requests
+/search: 46 requests
+/: 41 requests
+/api/data: 27 requests
+
+EVIDENCE SOURCE:
+
+Team-generated historical website log dataset.
+
+NOTE:
+
+This document records observed anomaly evidence.
+The actual root cause has not been independently verified.
